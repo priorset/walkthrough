@@ -1,0 +1,7 @@
+[
+  {"id": "INV-3101", "lines": [{"sku": "DESK-LAMP", "qty": 1, "unit_price": "8.00", "tax_rate": "0.0625"}], "total": "8.50"},
+  {"id": "INV-3102", "lines": [{"sku": "USB-C-CABLE", "qty": 1, "unit_price": "3.60", "tax_rate": "0.0625"}], "total": "3.82"},
+  {"id": "INV-3103", "lines": [{"sku": "STICKER-PACK", "qty": 2, "unit_price": "0.60", "tax_rate": "0.0625"}], "total": "1.28"},
+  {"id": "INV-3104", "lines": [{"sku": "PEN", "qty": 1, "unit_price": "0.40", "tax_rate": "0.0625"},
+                               {"sku": "ERASER", "qty": 2, "unit_price": "0.20", "tax_rate": "0.0625"}], "total": "0.84"}
+]
